@@ -29,3 +29,16 @@ Thumbs.db
 dist/
 build/
 *.egg-info/
+*.dta
+data/cps_00022.dta
+data/cps_00028.dta
+data/allmonth_analysis.dta
+data/sipp_analysis.dta
+data/pu2014w1.dta
+data/pu2014w2.dta
+data/pu2014w3_13.dta
+data/pu2014w4.dta
+claude/
+data files xu/
+results/
+old copy.ipynb
