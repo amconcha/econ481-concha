@@ -1,10 +1,10 @@
-[![Run Notebook](https://github.com/eisenhauerIO/projects-businss-decisions/actions/workflows/run-notebook.yml/badge.svg)](https://github.com/eisenhauerIO/projects-businss-decisions/actions/workflows/run-notebook.yml)
+[![Run Notebook](https://github.com/amconcha/econ481-concha/actions/workflows/run-notebook.yml/badge.svg)](https://github.com/amconcha/econ481-concha/actions/workflows/run-notebook.yml)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
-## Project Example
+## Occupational Licensing and Labor Market Fluidity
 
-The notebook project.ipynb contains an example project by [Annica Gehlen](https://github.com/amageh) from the 2019 iteration of the [OSE data science](https://github.com/OpenSourceEconomics/ose-course-data-science) class at Bonn University. It replicates the results from the following paper:
+The notebook project.ipynb contains a replication project by [Ana Concha](https://github.com/amconcha) from the 2025 iteration of the [ECON 481](https://github.com/eisenhauerIO) class. It replicates the results from the following paper:
 
-* Lindo, J. M., Sanders, N. J., & Oreopoulos, P. (2010). [Ability, Gender, and Performance Standards: Evidence from Academic Probation](https://www.aeaweb.org/articles?id=10.1257/app.2.2.95). *American Economic Journal: Applied Economics*, 2(2), 95-117.
+* Kleiner, M. M., & Xu, M. (2025). [Occupational Licensing and Labor Market Fluidity](https://doi.org/10.1086/730120). *Journal of Labor Economics*, 43(3), 937–983.
 
-Lindo et al. (2010) examine the effects of academic probation on student outcomes using a regression discontinuity design. The analysis is based on data from a large Canadian university and evaluates whether academic probation is successful in improving the performance of low scoring students. Consistent with a model of performance standards, the authors find that being placed on probation in the first year of university induces some students to drop out of school while it improves the grades of students who continue their studies. In a more general sense, academic probation can offer insights into how agents respond to negative incentives and the threat of punishment in a real-world context.
+Kleiner & Xu (2025) examine how occupational licensing affects labor market fluidity, defined as the rate at which workers move between occupations. Using data from the Current Population Survey (CPS), the authors find that licensing significantly reduces occupational mobility while increasing wage growth for licensed workers. About one fifth of all US workers hold a government-issued license, and this replication documents how that requirement creates barriers to entry for workers seeking to enter or transition into licensed occupations, with implications for worker welfare and economic efficiency.
